@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Buat Dappacuy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="heart-bg">
+        <span>❤️</span><span>💖</span><span>❤️</span><span>✨</span><span>🌸</span>
+        <span>❤️</span><span>💖</span><span>❤️</span><span>✨</span><span>🌸</span>
+    </div>
+
+    <div class="main-container">
+        <div class="long-letter">
+            <div class="letter-header">
+                <h1>Special for Dappacuy</h1>
+            </div>
+            
+            <div class="letter-body">
+                <p>Halo dap si paling gamecu nya esya,</p>
+               <p>aku lagi pengen aja bikin gini buat kamu, iya just for youu. semoga kamu baca ini dalam keadaan mood yang sangat bagus</p>
+               <p>udah lama ya kita ga kabar kabaran lagi, honestly i feel so greatt when u give some text for me setelah sekian lamanya, aku seneng denger kabar kamu selalu baik, jangan pernah bilang kabarmu buruk ya karena kabarku juga akan ikut buruk jika kamu bilang begitu hehe. </p>
+               <p>kamu mau tau ga di pandangan aku kamu itu kaya gimana?, jadi kamu itu adalahh apa ya adalah pokoknya hehe. aku melihat kamu sebagai laki-laki yang baik hati, (ekhem kasep), yang kadang ada nyebelin nya sih, tapi itu yang bikin lucu. semua hal itu hanya aku lihat pada diri kamu, dan ga pernah ada di orang lain. semoga sifat nya ga berubah yaa</p>
+               <p>maaf jika ada hal yang ga kamu suka tentang aku, i just wanna make u feel comfortable with me, kadang aku begitu excited kadang aku stecu yaa kadang juga so cool kadang juga excited lagi, tapi aku ngerasa nya si aku excited terus, yaa semoga ga sendirian ya.
+                tolong maklumi jika aku aga gimana gituu, apakah terlalu berlebihan? idk but beginilah perasaan aku yang sebenar benar nya. </p>
+                <p>aku ga perlu jalan jalan ke korea ketemu joshua ataupun keonho ataupun riwoo buat aku merasa senang, satu chat dari kamu aja udah bikin aku senang kok hahaa, ya jangan satu chat doang dongg, penuhin aja satu halaman chat.
+                    but idk gimana sebaliknya kamu ke aku, so gimana perasaan kamu nya aja ya.
+                </p>
+                <p>terimakasih yaa kamu udah selalu baik ke aku, bikin aku ngerasa aman dan nyaman, dan banyak hal lagi yang ga bisa aku deskripsikan.
+                    I will never get this feeling anymore, it only happens once in a lifetime and only comes from youu. tapi aku ga tau sebaliknya kamu kaya gimana, how do u feel, hmm.
+
+                </p>
+                <p>pokoknya begitu, jika ada yang berbicara buruk kepada kamu, don't hear it, kamu ga pernah buruk buat aku, alwayss d best. hope u always remember it.</p>
+            </div>
+
+            <div class="footer">
+                <p>Oh iya, aku punya notes buat kamu...</p>
+                <button class="btn-note" onclick="openPopup()">Buka Note Kecil 💌</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup" class="overlay">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <h3>✨ Quick Notes ✨</h3>
+            <div class="messages">
+                <p>"Jangan lupa makan ya, walaupun aku susah makan tapi kamu jangan"</p>
+                <p>"Semangat buat hari ini, esok, dan seterusnya"</p>
+                <p>"Kamu hebat banget hari ini, esok, dan ga pernah ga hebat, alwayss"</p>
+                <p>"always be my gamecu ya, hehe"</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="secret-poll" style="display: none;" class="polling-section">
+    <h3>💌 Pertanyaan Cepat:</h3>
+    <p>how do u feel abt this??</p>
+    
+    <div class="poll-options">
+        <button class="poll-btn" onclick="vote('suka bangeeet')">suka bangeeet</button>
+        <button class="poll-btn" onclick="vote('gasuka, alay')">gasuka, alay</button>
+    </div>
+    <p id="poll-result" class="poll-result"></p>
+</div>
+
+<div id="read-trigger" style="text-align: center; margin-top: 20px;">
+    <button class="btn-read" onclick="showPoll()">Selesai Membaca ❤️</button>
+</div>
+</div>
+
+
+
+    <script>
+        function openPopup() {
+            document.getElementById("popup").style.display = "flex";
+        }
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+    
+  function showPoll() {
+    // Cari elemen polling
+    const poll = document.getElementById("secret-poll");
+    const triggerBtn = document.getElementById("read-trigger");
+
+    // Sembunyikan tombol "Selesai Baca"
+    triggerBtn.style.display = "none";
+
+    // Munculkan polling
+    poll.style.display = "block";
+    poll.style.animation = "fadeIn 1s ease";
+}
+
+function vote(pilihan) {
+    const resultText = document.getElementById("poll-result");
+    let jawaban = "";
+
+    // Logika untuk memberikan jawaban berbeda
+    if (pilihan === 'suka bangeeet') {
+        jawaban = "yayy seneng banget kalo kamu suka, terima kasi udah mau dibaca dan telah di apresiasi yaa, entar aku bikin part 2 dehh (itu juga kalo mau)✨";
+    } 
+    else if (pilihan === 'gasuka, alay') {
+        jawaban = "yahh, sedih deh :c tapi gapapa sesuai perasaan kamu aja, karena aku kalo lagi excited tuh emang sukaa alayy hehe, but makasii yah sudah dilihat";
+    }
+    // Tampilkan jawabannya
+    resultText.innerHTML = jawaban;
+    
+    // Tambahkan efek animasi biar munculnya cantik
+    resultText.style.opacity = 0;
+    resultText.style.transform = "translateY(10px)";
+    
+ // 2. RESET ANIMASI (Trik agar bisa diklik berkali-kali)
+    // Kita hilangkan dulu teksnya sekejap
+    resultText.style.opacity = "0";
+    resultText.style.transform = "translateY(10px)";
+    resultText.style.transition = "none"; 
+
+    // 3. Masukkan teks baru dan munculkan kembali dengan halus
+    setTimeout(() => {
+        resultText.innerHTML = jawaban;
+        resultText.style.transition = "all 0.4s ease"; // Pasang kembali transisinya
+        resultText.style.opacity = "1";
+        resultText.style.transform = "translateY(0)";
+    }, 50); // Jeda 50ms sudah cukup untuk bikin efek "muncul baru"
+}
+
+    </script>
+</body>
+</html>
